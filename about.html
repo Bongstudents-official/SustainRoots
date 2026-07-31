@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SustainRoots</title>
+    <style>
+        :root {
+            --primary-green: #2d5a27;
+            --secondary-green: #4f7942;
+            --light-bg: #f4f7f2;
+            --text-dark: #333333;
+            --accent-earth: #8b5a2b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(45, 90, 39, 0.85), rgba(45, 90, 39, 0.85)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .about-section {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        .about-section h2 {
+            color: var(--primary-green);
+            font-size: 2rem;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .about-section h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary-green);
+            margin-top: 8px;
+        }
+
+        .about-section p {
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+            color: #555;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .value-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+            border-top: 4px solid var(--secondary-green);
+        }
+
+        .value-card h3 {
+            color: var(--primary-green);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--primary-green);
+            color: white;
+            margin-top: 60px;
+            font-size: 0.95rem;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>About SustainRoots</h1>
+        <p>Connecting conscious consumers with verified, eco-friendly products for a greener tomorrow.</p>
+    </header>
+
+    <div class="container">
+        <section class="about-section">
+            <h2>Our Mission</h2>
+            <p>At <strong>SustainRoots</strong>, we believe that every small choice we make creates a ripple effect across our planet. Our mission is to simplify sustainable living by hand-curating the finest eco-friendly products, zero-waste alternatives, and renewable energy tools available on Amazon.</p>
+            <p>We do the research so you don't have to. Whether you are looking to swap single-use plastics in your kitchen, upgrade to green tech gadgets, or build a conscious daily routine, SustainRoots guides you back to your environmental roots.</p>
+        </section>
+
+        <section class="about-section">
+            <h2>Why Choose Us?</h2>
+            <p>Navigating the green marketplace can be overwhelming with countless options and greenwashing. SustainRoots acts as your trusted directory, bringing transparency, rigorous standards, and honest recommendations to your fingertips.</p>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>🌱 Curated Integrity</h3>
+                    <p>Every product featured on our platform is evaluated for its eco-credentials, durability, and practical impact on waste reduction.</p>
+                </div>
+                <div class="value-card">
+                    <h3>♻️ Zero Waste Focus</h3>
+                    <p>We prioritize plastic-free packaging, biodegradable materials, and circular economy products that give back to the earth.</p>
+                </div>
+                <div class="value-card">
+                    <h3>🤝 Trusted Partnerships</h3>
+                    <p>As an Amazon affiliate partner, we provide seamless redirection to secure checkouts while ensuring you discover top-rated green items.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+     <!-- Footer Section -->
+    <footer id="site-footer" class="site-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3 class="footer-heading">SustainRoots</h3>
+                <p class="footer-about">Your premier destination for handpicked sustainable Amazon product recommendations, expert reviews, and daily discounts dedicated to protecting nature.</p>                <div class="social-icons">
+            </div>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="disclaimer.html">Affiliate Disclaimer</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-heading">Top Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#electronics-category">Electronics</a></li>
+                    <li><a href="index.html#home-kitchen-category">Home & Kitchen</a></li>
+                    <li><a href="index.html#fashion-category">Fashion</a></li>
+                    <li><a href="index.html#beauty-category">Beauty</a></li>
+                    <li><a href="index.html#sports-category">Sports</a></li>
+                    <li><a href="index.html#books-category">Books</a></li>
+                    <li><a href="index.html#gaming-category">Gaming</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3 class="footer-heading">Disclaimer</h3>
+                <p class="footer-disclaimer-text">SustainRoots is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. Discover our curated sustainable products—why not step ahead and protect nature by starting from your home?</p>            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 SustainRoots. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

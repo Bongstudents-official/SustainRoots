@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SustainRoots</title>
+    <style>
+        :root {
+            --primary-green: #2d5a27;
+            --secondary-green: #4f7942;
+            --light-bg: #f4f7f2;
+            --text-dark: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(45, 90, 39, 0.85), rgba(45, 90, 39, 0.85)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        .contact-card h2 {
+            color: var(--primary-green);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .contact-card p {
+            margin-bottom: 25px;
+            color: #555;
+            font-size: 1.02rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-green);
+        }
+
+        .form-group input, 
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            height: 150px;
+        }
+
+        .submit-btn {
+            background-color: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: var(--secondary-green);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--primary-green);
+            color: white;
+            margin-top: 60px;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+        <p>Have questions, suggestions, or partnership inquiries? We would love to hear from you.</p>
+    </header>
+
+    <div class="container">
+        <div class="contact-card">
+            <h2>Get in Touch</h2>
+            <p>Fill out the form below and our team will get back to you as soon as possible regarding our curated eco-friendly collections or affiliate support.</p>
+            
+            <form action="https://api.web3forms.com/submit" method="POST" class="secure-email-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <!-- The Secret Token: Connects this form straight to studentsbong@gmail.com -->
+    <input type="hidden" name="access_key" value="87cf3df8-7c8d-40be-9d83-aa7d91e3a94b">
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is this regarding?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+   <link rel="stylesheet" href="styles.css" />
+        <script src="script.js"></script>
+    <!-- Footer Section -->
+        <footer id="site-footer" class="site-footer">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3 class="footer-heading">SustainRoots</h3>
+                    <p class="footer-about">
+                        Your premier destination for handpicked sustainable Amazon product recommendations, expert
+                        reviews, and daily discounts dedicated to protecting nature.
+                    </p>
+                    <div class="social-icons"></div>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="disclaimer.html">Affiliate Disclaimer</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-heading">Top Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html#electronics-category">Electronics</a></li>
+                        <li><a href="index.html#home-kitchen-category">Home & Kitchen</a></li>
+                        <li><a href="index.html#fashion-category">Fashion</a></li>
+                        <li><a href="index.html#beauty-category">Beauty</a></li>
+                        <li><a href="index.html#sports-category">Sports</a></li>
+                        <li><a href="index.html#books-category">Books</a></li>
+                        <li><a href="index.html#gaming-category">Gaming</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-heading">Disclaimer</h3>
+                    <p class="footer-disclaimer-text">
+                        SustainRoots is a participant in the Amazon Services LLC Associates Program, an affiliate
+                        advertising program designed to provide a means for sites to earn advertising fees by
+                        advertising and linking to Amazon.com. Discover our curated sustainable products—why not step
+                        ahead and protect nature by starting from your home?
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 SustainRoots. All rights reserved.</p>
+            </div>
+        </footer>
+</body>
+</html>
